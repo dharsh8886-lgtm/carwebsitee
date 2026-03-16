@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toyota Fortuner</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Center the image and table */
+        .car-container {
+            text-align: center;
+            max-width: 500px; /* optional, limits width */
+            margin: 30px auto;
+        }
+
+        .car-image {
+            width: 300px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table td {
+            padding: 8px 10px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        table td:first-child {
+            font-weight: bold;
+            text-align: left;
+            width: 40%;
+        }
+
+        button {
+            background: #ff6600;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #e65c00;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+    <h2>DriveLux Cars</h2>
+    <a href="index.html">Home</a>
+    <a href="cars.html">Cars</a>
+    <a href="offers.html">Offers</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- Banner -->
+<div class="banner">
+    <h1>Toyota Fortuner Details</h1>
+</div>
+
+<!-- Car Details -->
+<div class="car-container">
+    <img src="images/car1.jpg" alt="Toyota Fortuner" class="car-image">
+
+    <table>
+        <tr><td>Price:</td><td>$40,000</td></tr>
+        <tr><td>Engine:</td><td>2.8L Diesel</td></tr>
+        <tr><td>Fuel Type:</td><td>Diesel</td></tr>
+        <tr><td>Mileage:</td><td>12 km/l</td></tr>
+        <tr><td>Seats:</td><td>7</td></tr>
+        <tr><td>Transmission:</td><td>Automatic</td></tr>
+        <tr><td>Top Speed:</td><td>180 km/h</td></tr>
+        <tr><td>Safety Features:</td><td>ABS, Airbags, Hill Assist, Traction Control</td></tr>
+        <tr><td>Color Options:</td><td>White, Black, Silver</td></tr>
+    </table>
+
+    <button onclick="window.location.href='booking.html?car=Toyota Fortuner'">Book Now</button>
+</div>
+
+</body>
+</html>
